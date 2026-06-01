@@ -1,0 +1,15 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "SecretKey": "Getting Secret key from CustomAppSetting.json",
+  "Secret": {
+    "ClientSecretKey": 1,
+    "ClientSecretValue": "Client Secret from CustomAppSetting.Json"
+
+  }
+}
